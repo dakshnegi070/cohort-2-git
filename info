@@ -1,0 +1,7 @@
+git init
+U= untracked
+M= modified
+A= added/tracked 
+
+git add index.html (status converted into A )
+git commit -m "first commit"
