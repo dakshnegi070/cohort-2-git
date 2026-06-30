@@ -5,3 +5,10 @@ A= added/tracked
 
 git add index.html (status converted into A )
 git commit -m "first commit"
+after modifing our code there is a m symbol coming which means modified and if we use 
+git diff           we will se the changes 
+then we do 
+git add style.css 
+git add info 
+and then
+git commit -m"second commit"
